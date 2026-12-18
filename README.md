@@ -55,6 +55,22 @@ With no project open, the assistant answers about all of them: what you worked o
 
 ---
 
+### A map of what it knows, and of what it does not
+
+Everything CodeSpace learns about your work is drawn as a living network. Your knowledge sits at the center. Around it are your projects, each with a ring that shows how well it is known. Each project has its areas (stack, history, lessons, Todos, tasks), and every point of an area is something real: a closed Todo, a lesson, a task. The technologies are the links between projects that share them. The dashed points are the gaps, so the map also shows what it does not know yet.
+
+<div align="center">
+<img src="docs/screenshots/knowledge-map.png" alt="The knowledge map: the core, six projects with their coverage rings, their areas and the technologies they share" width="840" />
+</div>
+
+Click a project and the map zooms in on it. The panel lists what is known in each area, so you can see at a glance where to write a lesson or close a Todo.
+
+<div align="center">
+<img src="docs/screenshots/knowledge-project.png" alt="A project selected on the knowledge map, with its stack, history, lessons, Todos and tasks" width="840" />
+</div>
+
+---
+
 ### Todos, tasks and the vault
 
 | Todos: request, plan, findings | Tasks in a built-in terminal |
@@ -94,6 +110,7 @@ With no project open, the assistant answers about all of them: what you worked o
 - Each piece of work is a Todo: the request, what was understood, the plan, the findings and the conclusions
 - Paste an email or a ticket and the assistant turns it into a Todo with a plan based on your real code
 - Closed Todos feed the project's profile: its history, its traps and the lessons learned
+- The knowledge map shows how well each project is known, and its gaps
 - Your other AI tools can use it too: Claude Code and Copilot in VS Code read and update your Todos and knowledge
 - "Today" writes the end-of-day report from the Todos you worked on and your commits
 
